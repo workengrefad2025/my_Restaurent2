@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us – Yemeni Restaurant</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* ===== Footer Styling ===== */
+    .footer {
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 25px 10px;
+      margin-top: 30px;
+      position: relative;
+      overflow: hidden;
+      animation: fadeInFooter 1.2s ease-in-out;
+    }
+
+    .footer p {
+      margin-bottom: 15px;
+      font-size: 1rem;
+      color: #ddd;
+    }
+
+    .footer .designer {
+      color: #ffb703;
+      font-weight: bold;
+    }
+
+    .footer .social-icons {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    .footer .social-icons a {
+      color: #fff;
+      font-size: 1.5rem;
+      transition: all 0.3s ease-in-out;
+      transform: translateY(0);
+    }
+
+    .footer .social-icons a:hover {
+      color: #ffb703;
+      transform: translateY(-6px) scale(1.2);
+      text-shadow: 0 0 15px rgba(255, 183, 3, 0.7);
+    }
+
+    /* ===== Animations ===== */
+    @keyframes fadeInFooter {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- ===== Navbar ===== -->
+  <div id="navbar">
+    <img src="logo restaurent.jpg" alt="Yemeni restaurant logo" class="logo">
+    <nav>
+      <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="about.html">ABOUT</a></li>
+        <li><a href="offers.html">OFFERS</a></li>
+        <li><a href="menu.html">MENU</a></li>
+        <li><a href="gallery.html">GALLERY</a></li>
+        <li><a href="contact.html" class="active">CONTACT</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- ===== Contact Section ===== -->
+  <section id="contact">
+    <div class="container">
+
+      <!-- ✅ Title -->
+      <h2 style="text-align: center; font-size: 2.2rem; margin-bottom: 25px; color: #070706; font-weight: 700; text-transform: uppercase; animation: fadeInFooter 1.2s ease-in-out;">
+        Contact Us
+      </h2>
+
+      <div class="contact-content">
+        <div class="contact-info">
+          <div>
+            <h3>Contact Info</h3>
+            <p><i class="fa-solid fa-location-dot"></i> Kangar, Perlis, Malaysia</p>
+            <p><i class="fa-solid fa-phone"></i> Phone: +60 177738987 </p>
+            <p><i class="fa-regular fa-envelope"></i> support@yemenirestutrant.com </p>
+          </div>
+          <div>
+            <h3>Working Hours</h3>
+            <p> 8:00 AM – 11:00 PM on weekdays</p>
+            <p> 11:00 AM – 1:00 AM on weekends</p>
+          </div>
+          <div>
+            <h3>Follow Us</h3>
+            <a href="https://www.facebook.com/share/1BdU2F9wA1/"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="https://www.instagram.com/refad_alameri"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <form>
+          <input type="text" name="name" id="name" placeholder="Full Name" required>
+          <input type="email" name="email" id="email" placeholder="Email Address" required>
+          <input type="text" name="subject" id="subject" placeholder="Subject" required>
+          <textarea name="message" id="message" cols="30" rows="5" placeholder="Message"></textarea>
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <p>Designed by <span class="designer">Eng. Refad Alameri</span></p>
+    <div class="social-icons">
+      <a href="https://www.facebook.com/share/19haPVZn6Y/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://wa.me/60177738987" target="_blank"><i class="fab fa-whatsapp"></i></a>
+      <a href="https://www.linkedin.com/in/refad-saeed-31467b378" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+      <a href="https://github.com/workengrefad2025" target="_blank"><i class="fab fa-github"></i></a>
+    </div>
+
+    <p>© 2025 REFAD ALAMERI. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

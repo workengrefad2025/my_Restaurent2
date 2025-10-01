@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="Order Yemeni Food - Yemen Restaurant">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order – Yemen Restaurant</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #fdfdfd;
+      color: #333;
+    }
+
+    /* ===== Header ===== */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 60px;
+      background: #fff;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 999;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo img {
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+    }
+
+    .logo h1 {
+      font-size: 20px;
+      font-weight: 700;
+      color: #e63946;
+    }
+
+    .contact-info {
+      display: flex;
+      gap: 20px;
+      font-size: 14px;
+      color: #444;
+    }
+
+    .contact-info i {
+      color: #e63946;
+      margin-right: 6px;
+    }
+
+    /* ===== Form Section ===== */
+    .order-container {
+      max-width: 600px;
+      margin: 60px auto;
+      background: #fff;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+      animation: fadeIn 1.2s ease;
+    }
+
+    .order-container h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #e29c05;
+      font-size: 26px;
+    }
+
+    .form-group {
+      margin-bottom: 18px;
+    }
+
+    .form-group label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: #333;
+    }
+
+    .form-group input,
+    .form-group select {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      font-size: 15px;
+      outline: none;
+      transition: border 0.3s ease;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus {
+      border: 1px solid #e63946;
+    }
+
+    /* ===== Submit Button with Animation ===== */
+    .submit-btn {
+      background: #e6c139;
+      color: #fff;
+      padding: 14px;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+      font-weight: bold;
+      animation: pulseGlow 2s infinite;
+      box-shadow: 0 0 12px rgba(230,57,70,0.5);
+      width: 100%;
+      display: block;
+      margin-top: 15px;
+    }
+
+    .submit-btn:hover {
+      background: #c72c3b;
+      box-shadow: 0 0 18px rgba(230,57,70,0.8);
+    }
+
+  .back-btn {
+    background: #555;
+    color: #fff;
+    padding: 12px;
+    font-size: 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: 600;
+    width: 100%;
+    display: block;
+    margin-top: 12px;
+  }
+
+  .back-btn:hover {
+    background: #333;
+  }
+
+      /* ===== Animations ===== */
+      @keyframes pulseGlow {
+        0% {
+          transform: scale(1);
+          box-shadow: 0 0 12px rgba(230,57,70,0.6);
+        }
+        50% {
+          transform: scale(1.07);
+          box-shadow: 0 0 20px rgba(230,57,70,0.9);
+        }
+        100% {
+          transform: scale(1);
+          box-shadow: 0 0 12px rgba(230,57,70,0.6);
+        }
+      }
+
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      /* ===== Responsive ===== */
+      @media (max-width: 768px) {
+        header {
+          flex-direction: column;
+          gap: 10px;
+          text-align: center;
+        }
+
+        .contact-info {
+          flex-direction: column;
+          gap: 8px;
+        }
+
+        .order-container {
+          margin: 30px 15px;
+          padding: 25px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- ===== Header ===== -->
+    <header>
+      <div class="logo">
+        <img src="logo restaurent.jpg" alt="Restaurant Logo">
+        <h1>Yemen Restaurant</h1>
+      </div>
+      <div class="contact-info">
+        <span><i class="fas fa-phone"></i> +60 177738987</span>
+        <span><i class="fas fa-envelope"></i> info@yemenrestaurant.com</span>
+      </div>
+    </header>
+
+    <!-- ===== Order Form ===== -->
+    <div class="order-container">
+      <h2>Place Your Order</h2>
+      <form action="#" method="POST">
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" placeholder="Enter your full name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" placeholder="Enter your phone number" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="Enter your email address" required>
+        </div>
+
+        <div class="form-group">
+          <label for="address">Delivery Address</label>
+          <input type="text" id="address" placeholder="Enter your location" required>
+        </div>
+
+        <div class="form-group">
+          <label for="payment">Payment Method</label>
+          <select id="payment" required>
+            <option value="">-- Select Payment Method --</option>
+            <option value="cash">Cash on Delivery</option>
+            <option value="online">Online Payment</option>
+          </select>
+        </div>
+
+        <button type="submit" class="submit-btn">Submit Order</button>
+        <button type="button" onclick="window.location.href='index.html'" class="back-btn">←Back to Home</button>
+        
+      </button>
+
+      </form>
+    </div>
+  </body>
+  </html>

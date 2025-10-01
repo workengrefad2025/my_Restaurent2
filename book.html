@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book a Table</title>
+  <link rel="stylesheet" href="bookt.css" />
+  <style>
+    /* ===== Global Reset ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: #111;
+      color: #fff;
+    }
+
+    /* ===== Hero Section ===== */
+    .hero {
+      height: 100vh;
+      background: url('table.jpg') no-repeat center center/cover;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    .overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.7);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    /* ===== Booking Box ===== */
+    .booking-box {
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(12px);
+      border-radius: 15px;
+      padding: 30px;
+      max-width: 450px;
+      width: 100%;
+      text-align: center;
+      animation: fadeInUp 1s ease-in-out;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+    }
+
+    .booking-box h1 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+      color: #eea403;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    .booking-box p {
+      font-size: 1rem;
+      margin-bottom: 20px;
+      color: #ddd;
+      animation: fadeIn 1.3s ease-in-out;
+    }
+
+    /* ===== Form ===== */
+    .input-group {
+      margin-bottom: 15px;
+      text-align: left;
+      animation: slideUp 1.2s ease-in-out;
+    }
+
+    label {
+      display: block;
+      font-size: 0.9rem;
+      margin-bottom: 5px;
+      color:  #050505;
+    }
+
+    input,
+    select {
+      width: 100%;
+      padding: 10px;
+      border-radius: 8px;
+      border: none;
+      outline: none;
+      font-size: 0.95rem;
+      background: rgba(255, 255, 255, 0.15);
+      color: #5b4b4b;
+      transition: all 0.3s ease;
+    }
+
+    input:focus,
+    select:focus {
+      background: rgba(255, 255, 255, 0.25);
+      transform: scale(1.02);
+    }
+
+    /* ===== Buttons ===== */
+    .btn-primary,
+    .btn-secondary {
+      width: 100%;
+      padding: 12px;
+      border-radius: 8px;
+      border: none;
+      font-size: 1rem;
+      margin-top: 10px;
+      cursor: pointer;
+      transition: 0.3s ease-in-out;
+    }
+
+    .btn-primary {
+      background:  rgb(209, 148, 4);
+      color: #111;
+      font-weight: bold;
+    }
+
+    .btn-primary:hover {
+      background:  rgb(0, 0, 0);
+      transform: translateY(-3px);
+      box-shadow: 0 5px 15px rgba(251, 133, 0, 0.4);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: #fff;
+      border: 1px solid  #c0392b;
+    }
+
+    .btn-secondary:hover {
+      background:  #c0392b;
+      color: #111;
+      transform: translateY(-3px);
+    }
+
+    /* ===== Animations ===== */
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+      }
+
+      to {
+        opacity: 1;
+      }
+    }
+
+    @keyframes slideUp {
+      from {
+        transform: translateY(30px);
+        opacity: 0;
+      }
+
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="hero">
+    <div class="overlay">
+      <div class="booking-box">
+        <h1>Reserve Your Table</h1>
+        <p>Enjoy a delicious Yemeni meal with your loved ones</p>
+        <form action="#" method="post">
+          <div class="input-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required />
+          </div>
+
+          <div class="input-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required />
+          </div>
+
+          <div class="input-group">
+            <label for="table-number">Table Number</label>
+            <select id="table-number" name="table-number" required>
+              <option value="">--Select--</option>
+              <option value="1">Table 1</option>
+              <option value="2">Table 2</option>
+              <option value="3">Table 3</option>
+              <option value="4">Table 4</option>
+              <option value="5">Table 5</option>
+              <option value="6">Table 6</option>
+              <option value="7">Table 7</option>
+              <option value="8">Table 8</option>
+              <option value="9">Table 9</option>
+              <option value="10">Table 10</option>
+            </select>
+          </div>
+
+          <div class="input-group">
+            <label for="booking-time">Time</label>
+            <input type="time" id="booking-time" name="booking-time" required />
+          </div>
+
+          <button type="submit" class="btn-primary">Confirm Booking</button>
+          <button type="button" onclick="window.location.href='index.html'" class="btn-secondary">Back to Home</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="description" content="Special Offers - Yemen Restaurant" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Offers – Yemen Restaurant</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Your main stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== Navbar ===== -->
+  <div id="navbar">
+    <img src="logo restaurent.jpg" alt="Yemeni restaurant logo" class="logo">
+    <nav>
+      <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="about.html">ABOUT</a></li>
+        <li><a href="offers.html" class="active">OFFERS</a></li>
+        <li><a href="menu.html">MENU</a></li>
+        <li><a href="gallery.html">GALLERY</a></li>
+        <li><a href="contact.html">CONTACT</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <!-- ===== Offers Section ===== -->
+  <section id="offers" class="fade-up">
+    <div class="container">
+      <div class="title">
+        <h2>Our Special Offers</h2>
+        <p>Exclusive discounts for our valued guests</p>
+      </div>
+
+      <div class="offers-items">
+
+        <!-- Offer 1 -->
+        <div class="offer-card">
+          <img src="fahsa.jpg" alt="Fahsa">
+          <div class="offer-body">
+            <h3>Fahsa</h3>
+            <p>Shredded lamb stew served hot in a stone bowl.</p>
+            <p><del>RM30</del> <span class="primary-text">RM15</span></p>
+            <!-- Order button sends item name as query param -->
+            <a href="order.html?item=Fahsa" class="btn btn-primary">Order Now</a>
+          </div>
+        </div>
+
+        <!-- Offer 2 -->
+        <div class="offer-card">
+          <img src="zurbain.jpg" alt="Zurbian">
+          <div class="offer-body">
+            <h3>Zurbian</h3>
+            <p>Rice and meat dish, full of aromatic spices.</p>
+            <p><del>RM50</del> <span class="primary-text">RM25</span></p>
+            <a href="order.html?item=Zurbian" class="btn btn-primary">Order Now</a>
+          </div>
+        </div>
+
+        <!-- Offer 3 -->
+        <div class="offer-card">
+          <img src="saltah.jpg" alt="Saltah">
+          <div class="offer-body">
+            <h3>Saltah</h3>
+            <p>Traditional Yemeni stew with fenugreek froth.</p>
+            <p><del>RM20</del> <span class="primary-text">RM13</span></p>
+            <a href="order.html?item=Saltah" class="btn btn-primary">Order Now</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <p>© 2025 REFAD ALAMERI. All rights reserved.</p>
+  </footer>
+  <!-- ===== Scripts ===== -->
+  <script src="scripts.js"></script>
+</body>
+</html>
